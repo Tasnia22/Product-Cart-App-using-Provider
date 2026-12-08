@@ -1,4 +1,7 @@
+
 <img width="270" height="606" alt="Screenshot_20261208_190935" src="https://github.com/user-attachments/assets/0454f2b9-6147-440d-a95e-b14b31053913" />
+<img width="270" height="606" alt="Screenshot_20261208_191050" src="https://github.com/user-attachments/assets/db1fa868-39b8-4041-872e-ce4122b7ef29" />
+
 
 # 🛒 Product Cart App
 
